@@ -13,3 +13,6 @@ Ensiklopedia fiqh interaktif dalam Bahasa Melayu dan Bahasa Arab berasaskan *al-
 
 ## Nota
 Glosari Melayu, terjemahan Melayu, transliterasi, label hukum dan ringkasan khilaf ialah bantuan pembelajaran; sila rujuk nas asal sebelum memetik dalam penulisan ilmiah atau fatwa.
+
+## Struktur
+`index.html` dan folder `aset/` mesti disalin bersama. Kedua-duanya dijana oleh `python3 build/build_app.py` (sumber dalam `build/src/`), jadi jangan sunting terus.
