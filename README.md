@@ -16,3 +16,6 @@ Glosari Melayu, terjemahan Melayu, transliterasi, label hukum dan ringkasan khil
 
 ## Struktur
 `index.html` dan folder `aset/` mesti disalin bersama. Kedua-duanya dijana oleh `python3 build/build_app.py` (sumber dalam `build/src/`), jadi jangan sunting terus.
+
+## Pengusaha
+Edisi Digital © 2026 **Shairazi Mohamad** & **Muzzammil Najib**. Teks asal al-Mawsu'ah al-Fiqhiyyah al-Kuwaytiyyah kekal milik penerbit asalnya (Wizarat al-Awqaf, Kuwait).
